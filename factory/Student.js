@@ -5,7 +5,7 @@ class Student {
   }
 
   getInfo() {
-    return `Name: ${this.name}, Age: ${this.age}`;
+    return `Student: ${this.name}, Age: ${this.age}`;
   }
 }
 

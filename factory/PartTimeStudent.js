@@ -7,9 +7,9 @@ class PartTimeStudent extends Student {
   }
 
   getInfo() {
-    return `${super.getInfo()}, Hours/Week: ${
+    return `${super.getInfo()} | Works ${
       this.hoursPerWeek
-    }, Type: Part-time`;
+    } hrs/week | Type: Part-Time`;
   }
 }
 
